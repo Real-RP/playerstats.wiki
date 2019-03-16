@@ -30,3 +30,4 @@ The most players that get's banned on GTA online, does have a modding menu, so t
 (Those players can get reported to FiveM if a menu is not allowed on your server)
 > Config.NoHacks = true
 
+[next site](https://github.com/Real-RP/playerstats/wiki/how-to:-Use-a-outdated-version)
