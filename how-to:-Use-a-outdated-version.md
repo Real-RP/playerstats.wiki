@@ -12,7 +12,9 @@ there you will see this line:
 
 change this just to the following: 
 
-"version":"0.0"
+`"version":"0.0"`
 
 it will not print and not send a chatmessage to anyone anymore.
 :hamburger:
+
+[back to homepage](https://github.com/Real-RP/playerstats/wiki)
