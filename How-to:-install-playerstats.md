@@ -42,3 +42,5 @@ make sure that you have the following things in the playerstats folder:
 
 
 done? GOOD! 👍 
+
+[next site](https://github.com/Real-RP/playerstats/wiki/How-to:-setup-config.lua)
