@@ -19,7 +19,7 @@ make sure that you have the following things in the playerstats folder:
       
 > ***update.json***
 
-**client**
+**client:**
 
 ***
 
@@ -34,7 +34,7 @@ make sure that you have the following things in the playerstats folder:
 > ***buttons.lua***
 
 
-**server**
+**server:**
 
 ***
 
