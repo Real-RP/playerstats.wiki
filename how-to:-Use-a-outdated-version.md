@@ -8,7 +8,7 @@ Now I explain you how to deactivate it, without deleting the whole code.
 go to the resource folder of playerstats and open the `playerstats/update.json`
 there you will see this line: 
 
-    `"version":"1.0"` --or something higher, if you've installed a new update.
+    "version":"1.0" --or something higher, if you've installed a new update.
 
 change this just to the following: 
 
