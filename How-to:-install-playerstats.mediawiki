@@ -7,13 +7,18 @@ Add `start playerstats` somewhere in your server.cfg. It doesn't matters where e
 
 make sure that you have the following things in the playerstats folder:
 
-playerstats >>client
->>__resource.lua  >>main.lua
->>config.lua      >>locations.lua
->>update.json     >>buttons.lua
+playerstats:
+>>__resource.lua 
+>>config.lua      
+>>update.json
 
-                    >>server
-                      >>main.lua
+client
+>>main.lua
+>>locations.lua
+>>buttons.lua
+
+server
+>>main.lua
 
 
 done? GOOD! 👍 
